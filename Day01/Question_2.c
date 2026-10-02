@@ -1,6 +1,2 @@
-/* Q2: Write a program to input two numbers and display their sum, difference, product, and quotient. */
 #include <stdio.h>
-
-int main(void) {
-    return 0;
-}
+int main(void){ double a,b; if(scanf("%lf%lf",&a,&b)!=2)return 1; printf("Sum: %.2f\nDifference: %.2f\nProduct: %.2f\n",a+b,a-b,a*b); if(b!=0)printf("Quotient: %.2f\n",a/b); else puts("Quotient: undefined"); return 0; }

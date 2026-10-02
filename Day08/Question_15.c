@@ -1,6 +1,3 @@
-/* Q15: Write a program to input a character and check whether it is an uppercase alphabet, lowercase alphabet, digit, or special character. */
 #include <stdio.h>
-
-int main(void) {
-    return 0;
-}
+#include <ctype.h>
+int main(void){ int c; if(scanf(" %c",&c)!=1)return 1; puts(isupper(c)?"Uppercase alphabet":islower(c)?"Lowercase alphabet":isdigit(c)?"Digit":"Special character"); return 0; }

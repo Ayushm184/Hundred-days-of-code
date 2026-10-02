@@ -1,6 +1,2 @@
-/* Q37: Write a program to find the LCM of two numbers. */
 #include <stdio.h>
-
-int main(void) {
-    return 0;
-}
+int main(void){ long long a,b,x,y; if(scanf("%lld%lld",&a,&b)!=2)return 1; x=a<0?-a:a;y=b<0?-b:b; long long p=x,q=y; while(q){long long t=p%q;p=q;q=t;} printf("%lld\n",p?x/p*y:0); return 0; }

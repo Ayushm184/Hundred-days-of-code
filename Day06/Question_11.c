@@ -1,6 +1,2 @@
-/* Q11: Write a program to input an integer and check whether it is even or odd using if–else. */
 #include <stdio.h>
-
-int main(void) {
-    return 0;
-}
+int main(void){ int n; if(scanf("%d",&n)!=1)return 1; puts(n%2==0?"Even":"Odd"); return 0; }

@@ -1,6 +1,2 @@
-/* Q25: Write a program to implement a basic calculator using switch-case for +, -, *, /, %. */
 #include <stdio.h>
-
-int main(void) {
-    return 0;
-}
+int main(void){ double a,b; char op; if(scanf("%lf %c %lf",&a,&op,&b)!=3)return 1; if(op=='+')printf("%.2f\n",a+b); else if(op=='-')printf("%.2f\n",a-b); else if(op=='*')printf("%.2f\n",a*b); else if(op=='/'&&b!=0)printf("%.2f\n",a/b); else if(op=='%'&&(long long)b!=0)printf("%lld\n",(long long)a%(long long)b); else return 1; return 0; }

@@ -1,6 +1,2 @@
-/* Q1: Write a program to input two numbers and display their sum. */
 #include <stdio.h>
-
-int main(void) {
-    return 0;
-}
+int main(void){ double a,b; if(scanf("%lf%lf",&a,&b)!=2)return 1; printf("%.2f\n",a+b); return 0; }

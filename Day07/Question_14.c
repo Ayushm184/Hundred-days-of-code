@@ -1,6 +1,3 @@
-/* Q14: Write a program to input a character and check whether it is a vowel or consonant using if–else. */
 #include <stdio.h>
-
-int main(void) {
-    return 0;
-}
+#include <ctype.h>
+int main(void){ int c; if(scanf(" %c",&c)!=1)return 1; c=tolower(c); puts(c=='a'||c=='e'||c=='i'||c=='o'||c=='u'?"Vowel":"Consonant"); return 0; }
