@@ -1,6 +1,3 @@
-/* Q130: Store multiple student records (name, roll number, marks) into a file using fprintf(). Then read them using fscanf() and display each record. */
+/* Q130 */
 #include <stdio.h>
-
-int main(void) {
-    return 0;
-}
+int main(void){FILE*f=fopen("students.txt","w");int n,m;char s[80];if(!f)return 1;while(scanf("%79s%d%d",s,&n,&m)==3)fprintf(f,"%s %d %d\n",s,n,m);fclose(f);f=fopen("students.txt","r");while(fscanf(f,"%79s%d%d",s,&n,&m)==3)printf("%s %d %d\n",s,n,m);fclose(f);return 0;}

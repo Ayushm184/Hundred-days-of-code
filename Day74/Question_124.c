@@ -1,6 +1,3 @@
-/* Q124: Take two filenames from the user – a source file and a destination file. Copy all the content from the source file to the destination file using fgetc() and fputc(). */
+/* Q124 */
 #include <stdio.h>
-
-int main(void) {
-    return 0;
-}
+int main(void){char a[256],b[256];int c;if(scanf("%255s%255s",a,b)!=2)return 1;FILE*x=fopen(a,"rb"),*y=fopen(b,"wb");if(!x||!y)return 1;while((c=fgetc(x))!=EOF)fputc(c,y);fclose(x);fclose(y);return 0;}

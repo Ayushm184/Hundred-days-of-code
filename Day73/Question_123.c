@@ -1,6 +1,4 @@
-/* Q123: Read a text file and count the total number of characters, words, and lines. A word is defined as a sequence of non-space characters separated by spaces or newlines. */
+/* Q123 */
 #include <stdio.h>
-
-int main(void) {
-    return 0;
-}
+#include <ctype.h>
+int main(void){FILE*f=fopen("info.txt","r");int c,in=0,ch=0,w=0,l=0;if(!f)return 1;while((c=fgetc(f))!=EOF){ch++;if(c=='\n')l++;if(isspace(c))in=0;else if(!in){w++;in=1;}}fclose(f);printf("Characters: %d\nWords: %d\nLines: %d\n",ch,w,l);return 0;}

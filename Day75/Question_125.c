@@ -1,6 +1,3 @@
-/* Q125: Open an existing file in append mode and allow the user to enter a new line of text. Append the text at the end without overwriting existing content. */
+/* Q125 */
 #include <stdio.h>
-
-int main(void) {
-    return 0;
-}
+int main(void){char f[256],s[512];if(scanf("%255s",f)!=1)return 1;getchar();if(!fgets(s,sizeof s,stdin))return 1;FILE*x=fopen(f,"a");if(!x)return 1;fputs(s,x);fclose(x);return 0;}
