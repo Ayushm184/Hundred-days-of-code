@@ -1,6 +1,3 @@
-/* Q135: Assign explicit values starting from 10 and print them. */
+/* Q135 */
 #include <stdio.h>
-
-int main(void) {
-    return 0;
-}
+int main(void){enum{A=10,B,C,D};printf("%d %d %d %d\n",A,B,C,D);return 0;}

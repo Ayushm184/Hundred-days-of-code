@@ -1,6 +1,3 @@
-/* Q139: Show that enums store integers by printing assigned values. */
+/* Q139 */
 #include <stdio.h>
-
-int main(void) {
-    return 0;
-}
+int main(void){enum{FIRST=4,SECOND=9};printf("%d %d\n",FIRST,SECOND);return 0;}

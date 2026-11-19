@@ -1,6 +1,3 @@
-/* Q132: Define an enum for traffic lights (RED, YELLOW, GREEN) and print 'Stop', 'Wait', or 'Go' based on its value. */
+/* Q132 */
 #include <stdio.h>
-
-int main(void) {
-    return 0;
-}
+int main(void){enum{RED,YELLOW,GREEN};int x;if(scanf("%d",&x)!=1)return 1;puts(x==RED?"Stop":x==YELLOW?"Wait":x==GREEN?"Go":"Invalid");return 0;}

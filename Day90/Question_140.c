@@ -1,6 +1,3 @@
-/* Q140: Define a struct with enum Gender and print person's gender. */
+/* Q140 */
 #include <stdio.h>
-
-int main(void) {
-    return 0;
-}
+int main(void){enum Gender{MALE,FEMALE,OTHER};int g;if(scanf("%d",&g)!=1)return 1;puts(g==MALE?"Male":g==FEMALE?"Female":"Other");return 0;}

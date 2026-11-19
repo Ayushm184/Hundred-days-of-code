@@ -1,6 +1,3 @@
-/* Q134: Define an enum with SUCCESS, FAILURE, and TIMEOUT, and print messages accordingly. */
+/* Q134 */
 #include <stdio.h>
-
-int main(void) {
-    return 0;
-}
+int main(void){enum{SUCCESS,FAILURE,TIMEOUT};int x;if(scanf("%d",&x)!=1)return 1;puts(x==SUCCESS?"Success":x==FAILURE?"Failure":x==TIMEOUT?"Timeout":"Invalid");return 0;}
